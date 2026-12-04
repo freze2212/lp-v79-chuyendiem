@@ -6,7 +6,7 @@ pages_build_output_dir = "."
 ENVIRONMENT = "production"
 TURNSTILE_SITEKEY = "0x4AAAAAAFT3-4mAMjiRPtyV"
 
-# Shared KV namespace (Freze). Data is isolated under the key "transfers_v79".
+# KV on Admin account. Data key: transfers_v79
 [[kv_namespaces]]
 binding = "XOAMA_KV"
-id = "ae45bcd2386d4fd9a98473173784607b"
+id = "fa38a970d05c4829ad9073d246bd5a03"
