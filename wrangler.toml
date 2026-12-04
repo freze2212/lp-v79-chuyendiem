@@ -4,7 +4,7 @@ pages_build_output_dir = "."
 
 [vars]
 ENVIRONMENT = "production"
-TURNSTILE_SITEKEY = "0x4AAAAAAFT3-4mAMjiRPtyV"
+TURNSTILE_SITEKEY = "0x4AAAAAAGf60AiUuNHQqOwk"
 
 # KV on Admin account. Data key: transfers_v79
 [[kv_namespaces]]
